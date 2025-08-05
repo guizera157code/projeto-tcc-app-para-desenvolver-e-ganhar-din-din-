@@ -1,0 +1,17 @@
+Tarefa,Categoria,Prioridade,Observações
+Definir escopo do MVP,Planejamento,Alta,Comece com 1 a 3 serviços
+Escolher nome e registrar domínio,Planejamento,Média,Verifique disponibilidade
+Criar protótipos no Figma,Design,Alta,Inclua cliente e prestador
+Validar protótipos com usuários,Design,Média,Feedback real é essencial
+Escolher stack backend e frontend,Arquitetura,Alta,Ex: Node.js + React Native
+Configurar banco de dados,Desenvolvimento,Alta,PostgreSQL recomendado
+Implementar cadastro com documentos,Desenvolvimento,Alta,RG/CNH + selfie
+Integrar localização no mapa,Desenvolvimento,Alta,Google Maps API
+Criar sistema de chat,Desenvolvimento,Média,Firebase ou Socket.io
+Criar sistema de avaliações,Desenvolvimento,Alta,Obrigatório após serviço
+Configurar split de pagamento,Pagamentos,Alta,Stripe ou Mercado Pago
+Criar termos de uso e política de segurança,Segurança,Alta,Exigir aceitação
+Implementar botão de emergência,Segurança,Média,Notifica suporte
+Criar painel administrativo,Admin,Alta,Moderar usuários e denúncias
+Publicar app na Play Store,Lançamento,Alta,R$25 taxa única
+Criar campanha de marketing inicial,Crescimento,Média,Foco local e redes sociais
